@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Vivek Yadav</h1>
-<h3 align="center">A passionate frontend developer</h3>
+<h3 align="center">A Passionate Machine learning Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vivekydv936&label=Profile%20views&color=0e75b6&style=flat" alt="vivekydv936" /> </p>
 
 - 🔭 I’m currently working on [Gen AI -Image Generator](https://github.com/vivekydv936/imageGenerator)
 
-- 💬 Ask me about **HTML,CSS,JAVASCRIPT**
+- 💬 Ask me about **Ml,NLP,Deep Learning and Transformers**
 
 - 📫 How to reach me **vivekydv936@gmail.com**
 
